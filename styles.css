@@ -22,6 +22,9 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; border-
 .brand img { display: block; }
 .header-link { font-size: 14px; text-decoration: none; }
 .header-link span, .contact-link span { margin-left: 6px; }
+.site-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 22px; font-size: 13px; }
+.site-nav a { text-decoration: none; }
+.site-nav a[aria-current="page"] { color: var(--ink); font-weight: 650; text-decoration: underline; }
 main { width: min(740px, calc(100% - 48px)); margin: 0 auto; }
 .introduction { padding-top: 76px; }
 .eyebrow { margin: 0 0 16px; color: var(--accent); font-size: 11px; line-height: 1.5; font-weight: 750; letter-spacing: 2px; }
@@ -37,6 +40,7 @@ h1 { margin: 0 0 24px; font-size: clamp(40px, 7vw, 64px); line-height: 1.1; font
 section { padding-top: 38px; scroll-margin-top: 24px; }
 h2 { margin: 0 0 15px; font-size: 24px; font-weight: 650; line-height: 1.35; letter-spacing: -.6px; }
 section p { margin: 0 0 17px; }
+section ol { margin: 0 0 20px; padding-left: 24px; }
 section ul { margin: 0 0 20px; padding-left: 24px; }
 section li { margin: 8px 0; padding-left: 3px; }
 strong { font-weight: 650; }
@@ -50,13 +54,41 @@ code { font-size: .83em; font-family: ui-monospace, SFMono-Regular, Consolas, mo
 .skip-link { position: absolute; top: 12px; left: 16px; padding: 8px 12px; z-index: 1; background: var(--paper); transform: translateY(-160%); }
 .skip-link:focus { transform: translateY(0); }
 
+.product-icon { display: block; margin-bottom: 28px; }
+.product-introduction h1 { max-width: 690px; }
+.compatibility { margin: 0; color: var(--muted); font-size: 13px; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 26px; font-size: 14px; }
+.button-link { padding: 9px 17px; background: var(--accent); color: white; border: 1px solid var(--accent); border-radius: 6px; font-weight: 650; text-decoration: none; }
+.button-link:hover { background: #194b3d; }
+.routing-example { margin: 44px 0 6px; padding: 25px 28px; background: #edf1e9; border: 1px solid var(--line); border-radius: 10px; }
+.routing-example .eyebrow { margin-bottom: 18px; }
+.routing-row { display: grid; grid-template-columns: 1fr auto 2fr; align-items: center; gap: 16px; margin-top: 10px; font-size: 15px; }
+.routing-source, .routing-destination { padding: 11px 14px; background: var(--paper); border: 1px solid var(--line); border-radius: 6px; }
+.routing-source { font-weight: 650; }
+.routing-arrow, .routing-plus { color: var(--accent); font-weight: 650; }
+.routing-plus { margin: 0 5px; }
+.routing-example .contact-note { margin-bottom: 0; }
+.feature-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 26px 0 20px; }
+.feature-card { padding: 21px; border: 1px solid var(--line); border-radius: 8px; }
+.feature-card .feature-number { margin: 0 0 13px; color: var(--accent); font-size: 12px; font-weight: 650; }
+.feature-card h3 { margin: 0 0 10px; font-size: 18px; font-weight: 650; line-height: 1.4; letter-spacing: -.2px; }
+.feature-card p:last-child { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.table-scroll { overflow-x: auto; margin-bottom: 20px; }
+.controls-table { width: 100%; border-collapse: collapse; font-size: 15px; text-align: left; }
+.controls-table caption { text-align: left; margin-bottom: 10px; color: var(--muted); font-size: 13px; }
+.controls-table th, .controls-table td { padding: 13px 15px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.controls-table thead th { background: #edf1e9; font-weight: 650; }
+.controls-table tbody th { width: 37%; font-weight: 500; }
+kbd { display: inline-block; padding: 0 5px; border: 1px solid #c8d0c5; border-radius: 4px; background: #f1f2ec; font: inherit; font-size: .9em; white-space: nowrap; }
+
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .site-header, .site-footer { width: calc(100% - 40px); }
-  .site-header { min-height: 85px; gap: 12px; }
+  .site-header { min-height: 85px; gap: 14px; flex-wrap: wrap; padding: 22px 0; }
   .brand { font-size: 15px; gap: 9px; }
   .brand img { width: 29px; height: 29px; }
   .header-link { font-size: 12px; }
+  .site-nav { width: 100%; justify-content: flex-start; gap: 8px 19px; font-size: 12px; }
   main { width: calc(100% - 40px); }
   .introduction { padding-top: 46px; }
   h1 { letter-spacing: -1.7px; }
@@ -65,6 +97,11 @@ code { font-size: .83em; font-family: ui-monospace, SFMono-Regular, Consolas, mo
   h2 { font-size: 22px; }
   .contents { gap: 10px 19px; }
   .site-footer { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .routing-example { padding: 20px; }
+  .routing-row { grid-template-columns: 1fr auto 1.6fr; gap: 9px; font-size: 13px; }
+  .routing-source, .routing-destination { padding: 10px; }
+  .feature-grid { grid-template-columns: 1fr; }
+  .controls-table th, .controls-table td { padding: 11px 8px; }
 }
 
 @media print {

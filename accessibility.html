@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Audio Router accessibility and controls guide: light and dark appearance, Reduce Motion, keyboard shortcuts, routing actions, and reporting a barrier.">
+    <meta name="color-scheme" content="light">
+    <title>Accessibility and Controls · Audio Router</title>
+    <link rel="canonical" href="https://potatoplaneta.github.io/audio-router-privacy/accessibility.html">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg?v=wave-patch-1">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=wave-patch-1">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png?v=wave-patch-1">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=wave-patch-1">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#accessibility">Skip to accessibility and controls</a>
+    <header class="site-header">
+      <a class="brand" href="product.html" aria-label="Audio Router product home">
+        <img src="app-icon.png?v=wave-patch-1" srcset="app-icon.png?v=wave-patch-1 1x, app-icon-512.png?v=wave-patch-1 2x" alt="" width="36" height="36">
+        <span>Audio Router</span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="product.html">Product</a>
+        <a href="support.html">Support</a>
+        <a href="accessibility.html" aria-current="page">Accessibility</a>
+        <a href="./">Privacy</a>
+      </nav>
+    </header>
+    <main id="accessibility">
+      <div class="introduction">
+        <p class="eyebrow">SET UP A MORE COMFORTABLE WORKSPACE.</p>
+        <h1>Accessibility and controls</h1>
+        <p class="lead">Adjust appearance and motion, find the available shortcuts, and learn how the routing graph exposes its controls.</p>
+        <p class="updated">Last updated: <time datetime="2026-10-23">October 23, 2026</time></p>
+      </div>
+      <aside class="overview" aria-label="Scope of this guide">
+        <p>Find the controls that work for you</p>
+        <p>Choose a light or dark appearance, reduce visual motion, and find alternatives to cable-dragging gestures. This guide explains the available controls and their limits. If you need help with a task, <a href="#contact">tell us where you get stuck</a>.</p>
+      </aside>
+      <nav class="contents" aria-label="Accessibility topics">
+        <a href="#appearance">Appearance</a>
+        <a href="#motion">Motion</a>
+        <a href="#keyboard">Keyboard</a>
+        <a href="#graph">Routing controls</a>
+        <a href="#contact">Report a barrier</a>
+      </nav>
+
+      <section id="appearance">
+        <h2>Light and dark appearance</h2>
+        <p>Open <strong>Audio Router Settings → General → Appearance</strong> and choose:</p>
+        <ul>
+          <li><strong>System:</strong> follow the light or dark appearance selected in macOS.</li>
+          <li><strong>Light:</strong> keep Audio Router in its light appearance.</li>
+          <li><strong>Dark:</strong> keep Audio Router in its dark appearance.</li>
+        </ul>
+        <p>The routing graph also responds to the macOS <strong>Increase contrast</strong> and <strong>Differentiate without color</strong> display preferences. These adaptations do not establish a measured contrast rating for the entire app.</p>
+      </section>
+
+      <section id="motion">
+        <h2>Reduce visual motion</h2>
+        <p>Turn on <strong>System Settings → Accessibility → Display → Reduce motion</strong>. Audio Router uses this preference to stop repeating cable-flow and waveform motion, avoid animated graph rearrangement, and show still connection previews in Settings.</p>
+        <p>For a separate connection-only preference, choose <strong>Audio Router Settings → Audio → Connection Activity → None</strong>. This changes the connection visualization without changing audio routing or processing. Other visual activity, such as audio meters, can still reflect the live signal.</p>
+      </section>
+
+      <section id="keyboard">
+        <h2>Keyboard controls</h2>
+        <p>Click the Audio Router icon in the macOS menu bar to open the panel. Right-click it for the menu containing Settings and Quit. The following shortcuts are available while the relevant Audio Router interface is active:</p>
+        <div class="table-scroll">
+          <table class="controls-table">
+            <caption>Implemented app shortcuts</caption>
+            <thead>
+              <tr><th scope="col">Key</th><th scope="col">Action</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><kbd>Command</kbd> + <kbd>,</kbd></th><td>Open Settings.</td></tr>
+              <tr><th scope="row"><kbd>Escape</kbd></th><td>Close the connection filter editor or dismiss the trial access sheet.</td></tr>
+              <tr><th scope="row"><kbd>Return</kbd></th><td>Activate the primary action in the trial access sheet, when that action is available.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Standard macOS controls can use the navigation supplied by macOS and your keyboard settings. The graph does not provide a general set of arrow-key shortcuts for connecting and dragging cables. See the accessible actions below for alternatives to those gestures.</p>
+      </section>
+
+      <section id="graph">
+        <h2>Accessible routing actions</h2>
+        <p>The routing graph exposes named source, connection, output, volume, and mute elements to macOS accessibility services. When using an assistive tool that presents custom actions, look for these actions on the relevant element:</p>
+        <ul>
+          <li><strong>Application or input source:</strong> connect to an available output or remove the source.</li>
+          <li><strong>Default source:</strong> set the Mac’s default output to an available device.</li>
+          <li><strong>Connection:</strong> open filters, unplug the connection, or move it to another output. A Default connection changes the default output instead.</li>
+          <li><strong>Output:</strong> connect an available source, set it as the default output, or hide it when unused.</li>
+          <li><strong>Volume and mute:</strong> use the exposed control; volume adjustment is available only where the device supports it.</li>
+        </ul>
+        <p>Action availability depends on the selected element and current routes. An app connection can be pressed to open its filters. Source and output volume elements expose increment and decrement actions, and removable graph elements expose a delete action.</p>
+        <p>These are accessibility actions rather than globally assigned keyboard shortcuts. Navigation and the way custom actions are presented depend on your assistive tool and macOS settings. If an element is unnamed, focus moves unexpectedly, or an action does not complete, please report the exact step.</p>
+      </section>
+
+      <section id="contact" class="contact">
+        <p class="eyebrow">HELP US REMOVE A BARRIER</p>
+        <h2>Accessibility feedback</h2>
+        <p>Email <a href="mailto:potatoplanet.studios@gmail.com?subject=Audio%20Router%20accessibility">potatoplanet.studios@gmail.com</a>. Please include your Audio Router and macOS versions, the assistive tool or display preference you use, the task you attempted, and the point where it became difficult.</p>
+        <p>You can also <a href="https://github.com/potatoplaneta/audio-router-privacy/issues/new?title=Accessibility%20feedback">open a public GitHub issue</a>. Keep private recordings, device names, file paths, and purchase information out of public reports. For general routing, permissions, or purchases, visit <a href="support.html">Support</a>.</p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>Audio Router · Accessibility and Controls</span>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="product.html">Product</a>
+        <a href="support.html">Support</a>
+        <a href="./">Privacy Policy</a>
+      </nav>
+    </footer>
+  </body>
+</html>
