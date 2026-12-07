@@ -2,6 +2,8 @@
 
 Public product, privacy, support, and accessibility pages for the Audio Router macOS app by PotatoPlanetStudios. The App Store name is Audio Router & Splitter.
 
+[Download Audio Router & Splitter on the Mac App Store](https://apps.apple.com/es/app/audio-router-splitter/id6823676297)
+
 - Product and App Store marketing URL: https://potatoplaneta.github.io/audio-router-privacy/product.html
 - Privacy policy: https://potatoplaneta.github.io/audio-router-privacy/
 - Support: https://potatoplaneta.github.io/audio-router-privacy/support.html
